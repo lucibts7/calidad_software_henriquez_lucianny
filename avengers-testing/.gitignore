@@ -1,0 +1,98 @@
+# ==========================================
+# 1. Dependencias y Gestores de Paquetes
+# ==========================================
+node_modules/
+jspm_packages/
+bower_components/
+.pnp
+.pnp.js
+
+# Entornos virtuales de Python (por si mezclas proyectos)
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# ==========================================
+# 2. Compilados y Caché (TypeScript / JS)
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.vite/
+
+# ==========================================
+# 3. Pruebas y Cobertura (Jest, Playwright, etc.)
+# ==========================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# ==========================================
+# 4. Logs y Archivos Temporales
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ==========================================
+# 5. Variables de Entorno y Secretos
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ==========================================
+# 6. Sistemas Operativos (Linux, Windows, macOS)
+# ==========================================
+# Linux
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ==========================================
+# 7. Editores e IDEs (VS Code, JetBrains, etc.)
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace

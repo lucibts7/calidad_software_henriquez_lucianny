@@ -1,5 +1,5 @@
 const {autorizarIngresoVehiculo} = 
-    require('../../../src/matchers/toBeTruthy/autorizarIngresoVehiculo_mp_henriquez_lucianny');
+    require('../../../../src/matchers/02_booleanos/toBeTruthy/autorizarIngresoVehiculo_mp_henriquez_lucianny');
 describe('Autorización de ingreso de vehículos', () => {
     test('Autoriza el ingreso si el vehículo tiene suficiente saldo y espacios libres', () => {
         const saldo = 60;

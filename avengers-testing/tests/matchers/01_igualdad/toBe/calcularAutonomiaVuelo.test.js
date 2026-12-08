@@ -1,5 +1,5 @@
 const {calcularAutonomiaVuelo} = 
-    require('../../../src/matchers/toBe/calcularAutonomiaVuelo');
+    require('../../../../src/matchers/01_igualdad/toBe/calcularAutonomiaVuelo');
 describe('Calculo de autonomia de vuelo', () => {    
     test('Calculo los minutos de vuelo', () => {
         const energia = 100;

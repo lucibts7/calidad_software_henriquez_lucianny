@@ -1,5 +1,5 @@
 const {autorizarMisionHulk} = 
-    require('../../../src/matchers/toBeTruthy/autorizarMisionHulk');
+    require('../../../../src/matchers/02_booleanos/toBeTruthy/autorizarMisionHulk');
 describe('Autorización de misiones de Hulk', () => {
     test('Autoriza la misión si Hulk tiene suficiente energía y control emocional', () => {
         const energia = 60;

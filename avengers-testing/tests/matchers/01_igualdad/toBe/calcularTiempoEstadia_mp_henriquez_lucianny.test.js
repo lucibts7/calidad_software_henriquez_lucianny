@@ -1,5 +1,5 @@
 const {calcularTiempoEstadia} = 
-    require('../../../src/matchers/toBe/calcularTiempoEstadia_mp_henriquez_lucianny');
+    require('../../../../src/matchers/01_igualdad/toBe/calcularTiempoEstadia_mp_henriquez_lucianny');
 describe('Calculo de tiempo de estadia', () => {    
     test('Calculo los minutos de estacionamiento', () => {
         const saldo = 100;

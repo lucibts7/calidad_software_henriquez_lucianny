@@ -1,5 +1,5 @@
 const {generarReporteEscudo} = 
-    require('../../../src/matchers/toEqual/generarReporteEscudo');
+    require('../../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo');
 describe('Generar reporte de escudo', () => {
     test('Generar reporte de escudo con 100 de daño inicial y 50% de absorción', () => {
         const danioInicial = 100;

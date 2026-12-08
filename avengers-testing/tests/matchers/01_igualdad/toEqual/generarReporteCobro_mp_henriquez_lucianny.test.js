@@ -1,5 +1,5 @@
 const {generarReporteCobro} = 
-    require('../../../src/matchers/toEqual/generarReporteCobro_mp_henriquez_lucianny');
+    require('../../../../src/matchers/01_igualdad/toEqual/generarReporteCobro_mp_henriquez_lucianny');
 describe('Generar reporte de cobro', () => {
     test('Generar reporte de cobro con 100 de monto inicial y 50% de descuento', () => {
         const montoInicial = 100;

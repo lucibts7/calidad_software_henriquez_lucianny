@@ -1,5 +1,5 @@
 const {registrarTicket} = 
-    require('../../../src/matchers/toScrictEqual/registrarTicket_mp_henriquez_lucianny');
+    require('../../../../src/matchers/01_igualdad/toScrictEqual/registrarTicket_mp_henriquez_lucianny');
 describe('Registro de tickets', () => {
     test('Registrar un ticket con placa, zona y descripción', () => {
         const placa = 'Ticket de prueba';
